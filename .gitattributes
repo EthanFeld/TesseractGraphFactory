@@ -1,0 +1,3 @@
+# Experimental receipts hash exact bytes. Preserve them on every checkout.
+# Disabling newline conversion does not disable readable text diffs.
+* -text
