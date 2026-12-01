@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "resource_estimates/chemistry_qpe/future_demo.py": "02c780e2e05665d7d6b19beb40032d413c3f83f1b35e765bda63fd836e9dc1c3",
+    "resource_estimates/chemistry_qpe/future_accuracy.py": "fdd06fab4280d2b8bb32337c845785d21bad0310401f6304cc261ade1903d2cd",
+    "resource_estimates/common/backend.py": "5ea8ae340195c102019fcec1fe1b083d6e04cc68c4f125bff346e2e0483af734",
+    "resource_estimates/common/model.py": "71a016535f0248d44c1589480d6f3c759792659fdace44d9e4c63a229c21ed39",
+    "resource_estimates/common/circuit.py": "fcb40efb166bfe96718e1336f9960724c07ab5dcd12d0ba20f333b22ccea9e7b",
+    "resource_estimates/common/selected.py": "ad4cd9b2b085958d52ce245c4767a255a845853a6f4121e669b0199875149323",
+    "resource_estimates/common/data/lih-pauli-hamiltonian.json": "9b908cb2b6a6c038d7d95023663cda2353d348428cf4e23e5ec33aa593db0183",
+    "resource_estimates/common/data/lih-hamiltonian.npz": "b23c4c5b95f8195172d31e2591abc6a3fa06f7480c48eedae31d63d69c260815",
+    "resource_estimates/common/data/lih-qpe-program-v1.json": "d9225cf0db05632ac287e772c88332dc5aaadae71aaca4bb919332bd87f2ce11",
+    "resource_estimates/chemistry_qpe/future_plot.py": "3e1d90fe2803e260d31ab3c236cbae78bbdf7e641149fc95d9a9f37ac64c3aee"
+  },
+  "sha256": {
+    "accuracy.json": "edef923123e614f0479157b97c0f9f1149e072da7003d0c1e7f331ffa3ba5752",
+    "controlled-U.json": "40edd18aaae148202a97f07aadc29e1c7b81eea01b4bb2dc147e8c992ba34f09",
+    "schedule.json": "b875565f561c3c79008e1dc5bbf172464f19b28b987225e6e1f027a7f00f5bf3",
+    "summary.csv": "3df8ddb905e48e385d2479d4d3ca9c4532e3695e470f44c4d2ce8ca32d1cfd71",
+    "overview.png": "32b533db3f29c17c4791496448c10ba64bfb0e86fba15bfd34833b009c34e236",
+    "overview.svg": "0e124d3526a902716242835f03e3887b30e607dda50f13a515ed4a3bfc75d491"
+  }
+}

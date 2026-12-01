@@ -1,0 +1,254 @@
+{
+  "schema": "curated-graph-factory-lean-verification-v1",
+  "status": "PASSED",
+  "scope": "23 fixed typed semantic audit targets: direct and graph Pauli rotations, coherent control, complete branch normalization and finite ADAPT/QPE program replacement. This is not an application timing or noisy accuracy certificate.",
+  "verified_at_utc": "2026-11-16T00:36:45.107537+00:00",
+  "lean_version": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "lean_executable_sha256": "7161ea29daf09926c0b636c4e0dd96881b5df5a2570269150b9ffc764fdba2aa",
+  "mathlib_repository": "https://github.com/leanprover-community/mathlib4.git",
+  "mathlib_commit": "b5eba595428809e96f3ed113bc7ba776c5f801ac",
+  "mathlib_manifest_sha256": "b9d8284abdc356398fda842869d98d0174a6ffc149f5bbf93811c3151f320ced",
+  "source_sha256": {
+    "AlgorithmAudit.lean": "fe13b22b46bee2baa5e03247491931c240651bdc11c49a1c6cd86a02cf3cfa7b",
+    "AlgorithmComposition.lean": "465f81b83df7ea684592003e5e2ad38c87c378a65a0927aaa6f03b69d568cf72",
+    "FactoryProof.lean": "8540aaed322d858212a3727c40642cda304504952622e3bf1d1874cf32e979e2",
+    "FactorySpecification.lean": "147c118afbf91ac021a24fba1cb255999ef901a8949e61ed8e0b015a7a51402d",
+    "lakefile.lean": "f9bb343af59710e958a243adb5ba8b86ea7a103a7690807e7636837ab43cc507",
+    "NewHamiltonianSpec.lean": "94569d43380f20d799d6e19185ab1b079638345c8c062e310f4e8399bf5e209f",
+    "PauliRotationAudit.lean": "e885bab500e58b1059b86785fcf4c1e6fda7a01864e7137f19bcbaf784cf3afe",
+    "PauliRotationProof.lean": "e0694cb75be83d8d50c6803cdad93b318feaebacce95ab86d0f33158084b096a",
+    "PauliRotationSpecification.lean": "668faf5627670fef311a33a7d79c283b6c6f83d4fe479d0edc986d957670dc49",
+    "QPESpecification.lean": "cb5af2cc594993a4880bee1013b62267c579b9001c060f1a13222a0cbf0c279c",
+    "check.ps1": "4ba7e4e4fc2eba94609f47906fb5668a1853f3eba94efae27d26aeeed2d7b3c1",
+    "lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "README.md": "b7cd6e4cf808a5117034505d2ca1ffe822469993f0ff189c319519e04b72ab9a",
+    ".gitignore": "84129ddc2ef7700e5c74989a2c3daa17914023cf010d31829fa30686056c9da5"
+  },
+  "retained_proof_sources_identical": true,
+  "retained_proof_source_sha256": {
+    "PauliRotationSpecification.lean": "668faf5627670fef311a33a7d79c283b6c6f83d4fe479d0edc986d957670dc49",
+    "PauliRotationProof.lean": "e0694cb75be83d8d50c6803cdad93b318feaebacce95ab86d0f33158084b096a",
+    "AlgorithmComposition.lean": "465f81b83df7ea684592003e5e2ad38c87c378a65a0927aaa6f03b69d568cf72",
+    "PauliRotationAudit.lean": "e885bab500e58b1059b86785fcf4c1e6fda7a01864e7137f19bcbaf784cf3afe",
+    "AlgorithmAudit.lean": "fe13b22b46bee2baa5e03247491931c240651bdc11c49a1c6cd86a02cf3cfa7b",
+    "NewHamiltonianSpec.lean": "94569d43380f20d799d6e19185ab1b079638345c8c062e310f4e8399bf5e209f",
+    "QPESpecification.lean": "cb5af2cc594993a4880bee1013b62267c579b9001c060f1a13222a0cbf0c279c",
+    "FactorySpecification.lean": "147c118afbf91ac021a24fba1cb255999ef901a8949e61ed8e0b015a7a51402d",
+    "FactoryProof.lean": "8540aaed322d858212a3727c40642cda304504952622e3bf1d1874cf32e979e2"
+  },
+  "local_source_modules_checked": 9,
+  "local_module_dependency_closure": "All imports resolve to the nine included local modules or pinned Mathlib/Lean libraries. No previous resource-estimate directory is required.",
+  "typed_audit_targets": 23,
+  "typed_core_audit_targets": 14,
+  "typed_algorithm_audit_targets": 9,
+  "theorems": [
+    {
+      "name": "IonPauliRotation.source_preparation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.pauli_twice",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.direct_circuit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.corrected_branch",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.branch_mass",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.density_channel",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.rotation_mass",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.complete_instrument",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.controlled_graph_branch",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.branch_weights_complete",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.stateMass_scale",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.rotation_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.rotation_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonPauliRotation.executed_correction_expectation",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.finite_algorithm_probability",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.direct_algorithm_target",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.factory_algorithm_target",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.finite_adapt_policy_target",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.complete_qpe_target",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.direct_controlled_power_operator",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.factory_controlled_power_operator",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.inverseFourierGate_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "IonAlgorithmComposition.copyPhaseControl_twice",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "standard_foundational_axioms_only": true,
+  "proof_holes_or_custom_axioms": false,
+  "forbidden_source_tokens": {
+    "AlgorithmAudit.lean": [],
+    "AlgorithmComposition.lean": [],
+    "FactoryProof.lean": [],
+    "FactorySpecification.lean": [],
+    "NewHamiltonianSpec.lean": [],
+    "PauliRotationAudit.lean": [],
+    "PauliRotationProof.lean": [],
+    "PauliRotationSpecification.lean": [],
+    "QPESpecification.lean": []
+  },
+  "kernel_check_mode": "All nine local source modules elaborated and kernel checked. Previously audited cached Mathlib imports trusted; full imported-library replay was not repeated.",
+  "package_configuration_elaboration": "PASSED",
+  "source_style_warnings": 7,
+  "audit_stdout": "'IonPauliRotation.source_preparation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.pauli_twice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.direct_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.corrected_branch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.branch_mass' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonPauliRotation.density_channel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.rotation_mass' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonPauliRotation.complete_instrument' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonPauliRotation.controlled_graph_branch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.branch_weights_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.stateMass_scale' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonPauliRotation.rotation_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.rotation_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonPauliRotation.executed_correction_expectation' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.finite_algorithm_probability' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.direct_algorithm_target' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.factory_algorithm_target' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.finite_adapt_policy_target' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.complete_qpe_target' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.direct_controlled_power_operator' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.factory_controlled_power_operator' depends on axioms: [propext, Quot.sound, Classical.choice]\n'IonAlgorithmComposition.inverseFourierGate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IonAlgorithmComposition.copyPhaseControl_twice' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "reproduction_command": "./check.ps1 -LeanExe <Lean4.8.0 executable> -MathlibRoot <pinned Mathlib directory>",
+  "limitations": [
+    "Ideal resource/channel semantics, not noisy Tesseract source quality",
+    "No timing-advantage theorem",
+    "No optimizer convergence or chemical-accuracy theorem",
+    "The independent numerical workload compilers require separate validation"
+  ]
+}

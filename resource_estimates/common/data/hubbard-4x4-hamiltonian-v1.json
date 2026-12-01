@@ -1,0 +1,892 @@
+{
+  "schema": "exact-open-spinful-hubbard-hamiltonian-v1",
+  "rows": 4,
+  "columns": 4,
+  "data_qubits": 32,
+  "t_exact": "1",
+  "U_exact": "8",
+  "energy_unit": "t",
+  "boundary_conditions": "Open horizontally and vertically",
+  "indexing": "site=row*columns+column; spin up=2*site, down=2*site+1; q0first words",
+  "fermionic_definition": "-t sum_<ij>,sigma(a\u2020_i,sigma a_j,sigma+a\u2020_j,sigma a_i,sigma)+U sum_i n_i,up n_i,down",
+  "jw_hopping_identity": "a\u2020_p a_q+a\u2020_q a_p=(X_p Z_(p+1)..Z_(q-1) X_q+Y_p Z_(p+1)..Z_(q-1) Y_q)/2 for p<q",
+  "onsite_identity": "n_up*n_down=(I-Z_up-Z_down+Z_up*Z_down)/4",
+  "terms": [
+    {
+      "x_mask": 0,
+      "z_mask": 0,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "32"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 1,
+      "pauli_q0_first": "ZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 2,
+      "pauli_q0_first": "IZIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 3,
+      "pauli_q0_first": "ZZIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 4,
+      "pauli_q0_first": "IIZIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 8,
+      "pauli_q0_first": "IIIZIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 12,
+      "pauli_q0_first": "IIZZIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 16,
+      "pauli_q0_first": "IIIIZIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 32,
+      "pauli_q0_first": "IIIIIZIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 48,
+      "pauli_q0_first": "IIIIZZIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 64,
+      "pauli_q0_first": "IIIIIIZIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 128,
+      "pauli_q0_first": "IIIIIIIZIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 192,
+      "pauli_q0_first": "IIIIIIZZIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 256,
+      "pauli_q0_first": "IIIIIIIIZIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 512,
+      "pauli_q0_first": "IIIIIIIIIZIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 768,
+      "pauli_q0_first": "IIIIIIIIZZIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 1024,
+      "pauli_q0_first": "IIIIIIIIIIZIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 2048,
+      "pauli_q0_first": "IIIIIIIIIIIZIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 3072,
+      "pauli_q0_first": "IIIIIIIIIIZZIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 4096,
+      "pauli_q0_first": "IIIIIIIIIIIIZIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 8192,
+      "pauli_q0_first": "IIIIIIIIIIIIIZIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 12288,
+      "pauli_q0_first": "IIIIIIIIIIIIZZIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 16384,
+      "pauli_q0_first": "IIIIIIIIIIIIIIZIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 32768,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIZIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 49152,
+      "pauli_q0_first": "IIIIIIIIIIIIIIZZIIIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 65536,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIZIIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 131072,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIZIIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 196608,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIZZIIIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 262144,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIZIIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 524288,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIZIIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 786432,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIZZIIIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 1048576,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIZIIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 2097152,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIZIIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 3145728,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIZZIIIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 4194304,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIZIIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 8388608,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIZIIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 12582912,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIZZIIIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 16777216,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIZIIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 33554432,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIZIIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 50331648,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIZZIIIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 67108864,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIZIIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 134217728,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIZIIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 201326592,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIZZIIII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 268435456,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIZIII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 536870912,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIZII",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 805306368,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIZZII",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 1073741824,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZI",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 2147483648,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZ",
+      "coefficient_exact": "-2"
+    },
+    {
+      "x_mask": 0,
+      "z_mask": 3221225472,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZZ",
+      "coefficient_exact": "2"
+    },
+    {
+      "x_mask": 5,
+      "z_mask": 2,
+      "pauli_q0_first": "XZXIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 5,
+      "z_mask": 7,
+      "pauli_q0_first": "YZYIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 10,
+      "z_mask": 4,
+      "pauli_q0_first": "IXZXIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 10,
+      "z_mask": 14,
+      "pauli_q0_first": "IYZYIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 20,
+      "z_mask": 8,
+      "pauli_q0_first": "IIXZXIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 20,
+      "z_mask": 28,
+      "pauli_q0_first": "IIYZYIIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 40,
+      "z_mask": 16,
+      "pauli_q0_first": "IIIXZXIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 40,
+      "z_mask": 56,
+      "pauli_q0_first": "IIIYZYIIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 80,
+      "z_mask": 32,
+      "pauli_q0_first": "IIIIXZXIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 80,
+      "z_mask": 112,
+      "pauli_q0_first": "IIIIYZYIIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 160,
+      "z_mask": 64,
+      "pauli_q0_first": "IIIIIXZXIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 160,
+      "z_mask": 224,
+      "pauli_q0_first": "IIIIIYZYIIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 257,
+      "z_mask": 254,
+      "pauli_q0_first": "XZZZZZZZXIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 257,
+      "z_mask": 511,
+      "pauli_q0_first": "YZZZZZZZYIIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 514,
+      "z_mask": 508,
+      "pauli_q0_first": "IXZZZZZZZXIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 514,
+      "z_mask": 1022,
+      "pauli_q0_first": "IYZZZZZZZYIIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1028,
+      "z_mask": 1016,
+      "pauli_q0_first": "IIXZZZZZZZXIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1028,
+      "z_mask": 2044,
+      "pauli_q0_first": "IIYZZZZZZZYIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1280,
+      "z_mask": 512,
+      "pauli_q0_first": "IIIIIIIIXZXIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1280,
+      "z_mask": 1792,
+      "pauli_q0_first": "IIIIIIIIYZYIIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2056,
+      "z_mask": 2032,
+      "pauli_q0_first": "IIIXZZZZZZZXIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2056,
+      "z_mask": 4088,
+      "pauli_q0_first": "IIIYZZZZZZZYIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2560,
+      "z_mask": 1024,
+      "pauli_q0_first": "IIIIIIIIIXZXIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2560,
+      "z_mask": 3584,
+      "pauli_q0_first": "IIIIIIIIIYZYIIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 4112,
+      "z_mask": 4064,
+      "pauli_q0_first": "IIIIXZZZZZZZXIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 4112,
+      "z_mask": 8176,
+      "pauli_q0_first": "IIIIYZZZZZZZYIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 5120,
+      "z_mask": 2048,
+      "pauli_q0_first": "IIIIIIIIIIXZXIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 5120,
+      "z_mask": 7168,
+      "pauli_q0_first": "IIIIIIIIIIYZYIIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 8224,
+      "z_mask": 8128,
+      "pauli_q0_first": "IIIIIXZZZZZZZXIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 8224,
+      "z_mask": 16352,
+      "pauli_q0_first": "IIIIIYZZZZZZZYIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 10240,
+      "z_mask": 4096,
+      "pauli_q0_first": "IIIIIIIIIIIXZXIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 10240,
+      "z_mask": 14336,
+      "pauli_q0_first": "IIIIIIIIIIIYZYIIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 16448,
+      "z_mask": 16256,
+      "pauli_q0_first": "IIIIIIXZZZZZZZXIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 16448,
+      "z_mask": 32704,
+      "pauli_q0_first": "IIIIIIYZZZZZZZYIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 20480,
+      "z_mask": 8192,
+      "pauli_q0_first": "IIIIIIIIIIIIXZXIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 20480,
+      "z_mask": 28672,
+      "pauli_q0_first": "IIIIIIIIIIIIYZYIIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 32896,
+      "z_mask": 32512,
+      "pauli_q0_first": "IIIIIIIXZZZZZZZXIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 32896,
+      "z_mask": 65408,
+      "pauli_q0_first": "IIIIIIIYZZZZZZZYIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 40960,
+      "z_mask": 16384,
+      "pauli_q0_first": "IIIIIIIIIIIIIXZXIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 40960,
+      "z_mask": 57344,
+      "pauli_q0_first": "IIIIIIIIIIIIIYZYIIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 65792,
+      "z_mask": 65024,
+      "pauli_q0_first": "IIIIIIIIXZZZZZZZXIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 65792,
+      "z_mask": 130816,
+      "pauli_q0_first": "IIIIIIIIYZZZZZZZYIIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 131584,
+      "z_mask": 130048,
+      "pauli_q0_first": "IIIIIIIIIXZZZZZZZXIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 131584,
+      "z_mask": 261632,
+      "pauli_q0_first": "IIIIIIIIIYZZZZZZZYIIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 263168,
+      "z_mask": 260096,
+      "pauli_q0_first": "IIIIIIIIIIXZZZZZZZXIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 263168,
+      "z_mask": 523264,
+      "pauli_q0_first": "IIIIIIIIIIYZZZZZZZYIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 327680,
+      "z_mask": 131072,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIXZXIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 327680,
+      "z_mask": 458752,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIYZYIIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 526336,
+      "z_mask": 520192,
+      "pauli_q0_first": "IIIIIIIIIIIXZZZZZZZXIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 526336,
+      "z_mask": 1046528,
+      "pauli_q0_first": "IIIIIIIIIIIYZZZZZZZYIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 655360,
+      "z_mask": 262144,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIXZXIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 655360,
+      "z_mask": 917504,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIYZYIIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1052672,
+      "z_mask": 1040384,
+      "pauli_q0_first": "IIIIIIIIIIIIXZZZZZZZXIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1052672,
+      "z_mask": 2093056,
+      "pauli_q0_first": "IIIIIIIIIIIIYZZZZZZZYIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1310720,
+      "z_mask": 524288,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIXZXIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1310720,
+      "z_mask": 1835008,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIYZYIIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2105344,
+      "z_mask": 2080768,
+      "pauli_q0_first": "IIIIIIIIIIIIIXZZZZZZZXIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2105344,
+      "z_mask": 4186112,
+      "pauli_q0_first": "IIIIIIIIIIIIIYZZZZZZZYIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2621440,
+      "z_mask": 1048576,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIXZXIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2621440,
+      "z_mask": 3670016,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIYZYIIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 4210688,
+      "z_mask": 4161536,
+      "pauli_q0_first": "IIIIIIIIIIIIIIXZZZZZZZXIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 4210688,
+      "z_mask": 8372224,
+      "pauli_q0_first": "IIIIIIIIIIIIIIYZZZZZZZYIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 5242880,
+      "z_mask": 2097152,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIXZXIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 5242880,
+      "z_mask": 7340032,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIYZYIIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 8421376,
+      "z_mask": 8323072,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIXZZZZZZZXIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 8421376,
+      "z_mask": 16744448,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIYZZZZZZZYIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 10485760,
+      "z_mask": 4194304,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIXZXIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 10485760,
+      "z_mask": 14680064,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIYZYIIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 16842752,
+      "z_mask": 16646144,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIXZZZZZZZXIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 16842752,
+      "z_mask": 33488896,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIYZZZZZZZYIIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 33685504,
+      "z_mask": 33292288,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIXZZZZZZZXIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 33685504,
+      "z_mask": 66977792,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIYZZZZZZZYIIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 67371008,
+      "z_mask": 66584576,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIXZZZZZZZXIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 67371008,
+      "z_mask": 133955584,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIYZZZZZZZYIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 83886080,
+      "z_mask": 33554432,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIXZXIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 83886080,
+      "z_mask": 117440512,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIYZYIIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 134742016,
+      "z_mask": 133169152,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIXZZZZZZZXIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 134742016,
+      "z_mask": 267911168,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIYZZZZZZZYIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 167772160,
+      "z_mask": 67108864,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIXZXIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 167772160,
+      "z_mask": 234881024,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIYZYIIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 269484032,
+      "z_mask": 266338304,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIXZZZZZZZXIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 269484032,
+      "z_mask": 535822336,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIYZZZZZZZYIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 335544320,
+      "z_mask": 134217728,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIXZXIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 335544320,
+      "z_mask": 469762048,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIYZYIII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 538968064,
+      "z_mask": 532676608,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIXZZZZZZZXII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 538968064,
+      "z_mask": 1071644672,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIYZZZZZZZYII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 671088640,
+      "z_mask": 268435456,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIXZXII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 671088640,
+      "z_mask": 939524096,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIYZYII",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1077936128,
+      "z_mask": 1065353216,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIXZZZZZZZXI",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1077936128,
+      "z_mask": 2143289344,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIYZZZZZZZYI",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1342177280,
+      "z_mask": 536870912,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIXZXI",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 1342177280,
+      "z_mask": 1879048192,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIYZYI",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2155872256,
+      "z_mask": 2130706432,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIXZZZZZZZX",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2155872256,
+      "z_mask": 4286578688,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIYZZZZZZZY",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2684354560,
+      "z_mask": 1073741824,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIXZX",
+      "coefficient_exact": "-1/2"
+    },
+    {
+      "x_mask": 2684354560,
+      "z_mask": 3758096384,
+      "pauli_q0_first": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIYZY",
+      "coefficient_exact": "-1/2"
+    }
+  ],
+  "term_count": 145,
+  "spatial_edges": 24,
+  "coefficient_l1_exact": "176",
+  "identity_coefficient_exact": "32",
+  "commuting_flip_mask_blocks": 49,
+  "scope": "Exact algebraic model Hamiltonian. No particular compound, parameter fitting, ground-state overlap or practical advantage is certified."
+}

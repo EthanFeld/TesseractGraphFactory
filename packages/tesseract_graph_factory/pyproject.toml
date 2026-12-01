@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tesseract-graph-factory"
+version = "0.1.0"
+description = "Reusable Guppy Tesseract graph-state preparation and bounded recovery"
+requires-python = ">=3.12,<3.13"
+dependencies = ["guppylang==1.1.3"]
+readme = "README.md"
+
+[tool.setuptools.package-data]
+tesseract_graph_factory = ["metadata.json"]

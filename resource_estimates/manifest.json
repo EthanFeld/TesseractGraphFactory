@@ -1,0 +1,321 @@
+{
+  "schema": "selected-modular-ion-resource-estimates-v1",
+  "source_sha256_before": {
+    "resource_estimates/common/__init__.py": "f1bf2e1be65efc5a4b76274c5c55bad8aefc05b6bb0fc8b00e92281b2c60979b",
+    "resource_estimates/common/backend.py": "5ea8ae340195c102019fcec1fe1b083d6e04cc68c4f125bff346e2e0483af734",
+    "resource_estimates/common/circuit.py": "fcb40efb166bfe96718e1336f9960724c07ab5dcd12d0ba20f333b22ccea9e7b",
+    "resource_estimates/common/data/hubbard-4x4-doped-program-v2.json": "9dcc4d385b46811df27b725d63eaabe5229a052395b1e69a3487c83e8c4c211e",
+    "resource_estimates/common/data/hubbard-4x4-hamiltonian-v1.json": "4e71567d976034f58de6e552219bd2787cb612757dbb9586b56f67f714c7fda4",
+    "resource_estimates/common/data/hubbard-8x8-doped-program-v2.json": "06ae63c2849ab3bafd88c0eca5be004458f92458214d4e29902a051f30c69cff",
+    "resource_estimates/common/data/lih-adapt-trace-v1.json": "5198ce9033aa4f9c1a806d02f0883f447691f941288cda06acb11a1315fb4801",
+    "resource_estimates/common/data/lih-hamiltonian.npz": "b23c4c5b95f8195172d31e2591abc6a3fa06f7480c48eedae31d63d69c260815",
+    "resource_estimates/common/data/lih-measurement-plan-v1.json": "bb497c5cd9d98ec735e374c3371dbe2ea0919757c83d789242c4184107ee94c9",
+    "resource_estimates/common/data/lih-pauli-hamiltonian.json": "9b908cb2b6a6c038d7d95023663cda2353d348428cf4e23e5ec33aa593db0183",
+    "resource_estimates/common/data/lih-qpe-program-v1.json": "d9225cf0db05632ac287e772c88332dc5aaadae71aaca4bb919332bd87f2ce11",
+    "resource_estimates/common/data/lih-screening-observables-v1.json.gz": "6e23ceb2a2c18ef2e0ff585dab79495011388915d5ed5c0b20becb42106893a0",
+    "resource_estimates/common/formal/AlgorithmAudit.lean": "fe13b22b46bee2baa5e03247491931c240651bdc11c49a1c6cd86a02cf3cfa7b",
+    "resource_estimates/common/formal/AlgorithmComposition.lean": "465f81b83df7ea684592003e5e2ad38c87c378a65a0927aaa6f03b69d568cf72",
+    "resource_estimates/common/formal/check.ps1": "4ba7e4e4fc2eba94609f47906fb5668a1853f3eba94efae27d26aeeed2d7b3c1",
+    "resource_estimates/common/formal/FactoryProof.lean": "8540aaed322d858212a3727c40642cda304504952622e3bf1d1874cf32e979e2",
+    "resource_estimates/common/formal/FactorySpecification.lean": "147c118afbf91ac021a24fba1cb255999ef901a8949e61ed8e0b015a7a51402d",
+    "resource_estimates/common/formal/lakefile.lean": "f9bb343af59710e958a243adb5ba8b86ea7a103a7690807e7636837ab43cc507",
+    "resource_estimates/common/formal/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "resource_estimates/common/formal/NewHamiltonianSpec.lean": "94569d43380f20d799d6e19185ab1b079638345c8c062e310f4e8399bf5e209f",
+    "resource_estimates/common/formal/PauliRotationAudit.lean": "e885bab500e58b1059b86785fcf4c1e6fda7a01864e7137f19bcbaf784cf3afe",
+    "resource_estimates/common/formal/PauliRotationProof.lean": "e0694cb75be83d8d50c6803cdad93b318feaebacce95ab86d0f33158084b096a",
+    "resource_estimates/common/formal/PauliRotationSpecification.lean": "668faf5627670fef311a33a7d79c283b6c6f83d4fe479d0edc986d957670dc49",
+    "resource_estimates/common/formal/QPESpecification.lean": "cb5af2cc594993a4880bee1013b62267c579b9001c060f1a13222a0cbf0c279c",
+    "resource_estimates/common/model.py": "71a016535f0248d44c1589480d6f3c759792659fdace44d9e4c63a229c21ed39",
+    "resource_estimates/common/selected.py": "ad4cd9b2b085958d52ce245c4767a255a845853a6f4121e669b0199875149323",
+    "resource_estimates/common/test_backend.py": "e6055e2d77d1e7498a180e4eab4eaa078b8222861a9f90e637ce69c22d77f36f",
+    "resource_estimates/common/test_circuit.py": "52d50d440e819fa17c9a1046074763e1def0bef380dd93daf291213ca05afa96",
+    "resource_estimates/common/test_evidence.py": "bc0d50bb08e59ebf6da80138eb1d705f46188b19f4071da3537674bfc41db12d",
+    "resource_estimates/common/test_future_qpe_accuracy.py": "36f02dc94e89def580148febaa1db57f6c8cd254d4d4b02d1e180415921cb77d",
+    "resource_estimates/common/test_future_qpe_compilation.py": "438055391c91e90fcfb25f678f59152d071ac1e7c358fec0c3a8580d48d65110",
+    "resource_estimates/common/test_future_qpe_evidence.py": "da3e1d968da5cd7239412c6955cf5f18a193b914d55ee1e1b09a3dd17b7d1e4f",
+    "resource_estimates/common/test_future_qpe_schedule.py": "38a5b4af3bf0ca8b09cd9e0a6caad02111393f555bcd1ccdfdeffdfdb6f6bc3b",
+    "resource_estimates/common/test_model.py": "9b8b5ed9caf3abd64ea844bb096209cc078d217c584cdfea195163d4a6eb5f84",
+    "resource_estimates/common/test_run.py": "60e1e88d11e8f7f2303384c2d93e82b97be95df5407da055341ad7b312b46136",
+    "resource_estimates/common/test_selected.py": "1c0b40e09c0f3618f9ebe33fe805320210afd12a98f2488afbe4105a3039225f",
+    "resource_estimates/requirements.txt": "3f90a7e5111191a5c58b5a8a89ed3f9ea6dc52dcb4bf9cd1fee9a43cee9d68c4",
+    "resource_estimates/run.py": "a07ee1740a3afca034f5b8b06b8983e175653200a5adb936492ecefc68c63491"
+  },
+  "source_sha256_after": {
+    "resource_estimates/common/__init__.py": "f1bf2e1be65efc5a4b76274c5c55bad8aefc05b6bb0fc8b00e92281b2c60979b",
+    "resource_estimates/common/backend.py": "5ea8ae340195c102019fcec1fe1b083d6e04cc68c4f125bff346e2e0483af734",
+    "resource_estimates/common/circuit.py": "fcb40efb166bfe96718e1336f9960724c07ab5dcd12d0ba20f333b22ccea9e7b",
+    "resource_estimates/common/data/hubbard-4x4-doped-program-v2.json": "9dcc4d385b46811df27b725d63eaabe5229a052395b1e69a3487c83e8c4c211e",
+    "resource_estimates/common/data/hubbard-4x4-hamiltonian-v1.json": "4e71567d976034f58de6e552219bd2787cb612757dbb9586b56f67f714c7fda4",
+    "resource_estimates/common/data/hubbard-8x8-doped-program-v2.json": "06ae63c2849ab3bafd88c0eca5be004458f92458214d4e29902a051f30c69cff",
+    "resource_estimates/common/data/lih-adapt-trace-v1.json": "5198ce9033aa4f9c1a806d02f0883f447691f941288cda06acb11a1315fb4801",
+    "resource_estimates/common/data/lih-hamiltonian.npz": "b23c4c5b95f8195172d31e2591abc6a3fa06f7480c48eedae31d63d69c260815",
+    "resource_estimates/common/data/lih-measurement-plan-v1.json": "bb497c5cd9d98ec735e374c3371dbe2ea0919757c83d789242c4184107ee94c9",
+    "resource_estimates/common/data/lih-pauli-hamiltonian.json": "9b908cb2b6a6c038d7d95023663cda2353d348428cf4e23e5ec33aa593db0183",
+    "resource_estimates/common/data/lih-qpe-program-v1.json": "d9225cf0db05632ac287e772c88332dc5aaadae71aaca4bb919332bd87f2ce11",
+    "resource_estimates/common/data/lih-screening-observables-v1.json.gz": "6e23ceb2a2c18ef2e0ff585dab79495011388915d5ed5c0b20becb42106893a0",
+    "resource_estimates/common/formal/AlgorithmAudit.lean": "fe13b22b46bee2baa5e03247491931c240651bdc11c49a1c6cd86a02cf3cfa7b",
+    "resource_estimates/common/formal/AlgorithmComposition.lean": "465f81b83df7ea684592003e5e2ad38c87c378a65a0927aaa6f03b69d568cf72",
+    "resource_estimates/common/formal/check.ps1": "4ba7e4e4fc2eba94609f47906fb5668a1853f3eba94efae27d26aeeed2d7b3c1",
+    "resource_estimates/common/formal/FactoryProof.lean": "8540aaed322d858212a3727c40642cda304504952622e3bf1d1874cf32e979e2",
+    "resource_estimates/common/formal/FactorySpecification.lean": "147c118afbf91ac021a24fba1cb255999ef901a8949e61ed8e0b015a7a51402d",
+    "resource_estimates/common/formal/lakefile.lean": "f9bb343af59710e958a243adb5ba8b86ea7a103a7690807e7636837ab43cc507",
+    "resource_estimates/common/formal/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "resource_estimates/common/formal/NewHamiltonianSpec.lean": "94569d43380f20d799d6e19185ab1b079638345c8c062e310f4e8399bf5e209f",
+    "resource_estimates/common/formal/PauliRotationAudit.lean": "e885bab500e58b1059b86785fcf4c1e6fda7a01864e7137f19bcbaf784cf3afe",
+    "resource_estimates/common/formal/PauliRotationProof.lean": "e0694cb75be83d8d50c6803cdad93b318feaebacce95ab86d0f33158084b096a",
+    "resource_estimates/common/formal/PauliRotationSpecification.lean": "668faf5627670fef311a33a7d79c283b6c6f83d4fe479d0edc986d957670dc49",
+    "resource_estimates/common/formal/QPESpecification.lean": "cb5af2cc594993a4880bee1013b62267c579b9001c060f1a13222a0cbf0c279c",
+    "resource_estimates/common/model.py": "71a016535f0248d44c1589480d6f3c759792659fdace44d9e4c63a229c21ed39",
+    "resource_estimates/common/selected.py": "ad4cd9b2b085958d52ce245c4767a255a845853a6f4121e669b0199875149323",
+    "resource_estimates/common/test_backend.py": "e6055e2d77d1e7498a180e4eab4eaa078b8222861a9f90e637ce69c22d77f36f",
+    "resource_estimates/common/test_circuit.py": "52d50d440e819fa17c9a1046074763e1def0bef380dd93daf291213ca05afa96",
+    "resource_estimates/common/test_evidence.py": "bc0d50bb08e59ebf6da80138eb1d705f46188b19f4071da3537674bfc41db12d",
+    "resource_estimates/common/test_future_qpe_accuracy.py": "36f02dc94e89def580148febaa1db57f6c8cd254d4d4b02d1e180415921cb77d",
+    "resource_estimates/common/test_future_qpe_compilation.py": "438055391c91e90fcfb25f678f59152d071ac1e7c358fec0c3a8580d48d65110",
+    "resource_estimates/common/test_future_qpe_evidence.py": "da3e1d968da5cd7239412c6955cf5f18a193b914d55ee1e1b09a3dd17b7d1e4f",
+    "resource_estimates/common/test_future_qpe_schedule.py": "38a5b4af3bf0ca8b09cd9e0a6caad02111393f555bcd1ccdfdeffdfdb6f6bc3b",
+    "resource_estimates/common/test_model.py": "9b8b5ed9caf3abd64ea844bb096209cc078d217c584cdfea195163d4a6eb5f84",
+    "resource_estimates/common/test_run.py": "60e1e88d11e8f7f2303384c2d93e82b97be95df5407da055341ad7b312b46136",
+    "resource_estimates/common/test_selected.py": "1c0b40e09c0f3618f9ebe33fe805320210afd12a98f2488afbe4105a3039225f",
+    "resource_estimates/requirements.txt": "3f90a7e5111191a5c58b5a8a89ed3f9ea6dc52dcb4bf9cd1fee9a43cee9d68c4",
+    "resource_estimates/run.py": "a07ee1740a3afca034f5b8b06b8983e175653200a5adb936492ecefc68c63491"
+  },
+  "sources_unchanged": true,
+  "profile": {
+    "attempt_ns": 1168,
+    "burst_ns": 200000,
+    "cool_ns": 2254000,
+    "success_probability": 0.000141,
+    "transfer_acceptance": 1.0,
+    "reset_ns": 450000,
+    "cnot_ns": 315000,
+    "zz_ns": 300000,
+    "one_ns": 5000,
+    "readout_ns": 500000,
+    "feedback_ns": 5000,
+    "move_cool_ns": 1000000,
+    "ttl_ns": 1000000000,
+    "dd_ns": 7400000,
+    "modules": 4
+  },
+  "source_MC_replicates": 4,
+  "seeds": [
+    20261115,
+    20311114,
+    20361113,
+    20411112
+  ],
+  "comparison": [
+    "on_demand",
+    "graph_factory"
+  ],
+  "scope": "Five selected application implementations on one declared modular trapped-ion interface. Factory supply overlaps preparation with algorithm execution. Photons distribute entanglement between ions; computation and memory remain in ions.",
+  "accounting": "Every coherent attempt starts empty. All executed source failures, retries, conditional corrections and in-flight prefixes at completion are included. Actual finite batch counts weight complete attempts; justified terminal success probabilities include rejected algorithm attempts. Online data/consumer work and total executed work are reported separately.",
+  "clock_scope": "Complete declared quantum programs and the saved ADAPT measurement plan, including native gates and terminal basis/readout. Common classical processing time is additional. The fixed QAOA sampling circuits do not include an optimizer or certify a solution probability.",
+  "uncertainty_scope": "Paired source/scheduling Monte Carlo only; the reported interval excludes physical-parameter uncertainty and model error.",
+  "physical_quality": {
+    "target_code": "Tesseract",
+    "resource_purity": null,
+    "arbitrary_input_gate_error": null,
+    "consumed_CCZ_logical_error": null,
+    "measured_computation_error": null,
+    "logical_adapter_qualified": false,
+    "scope": "Conditional physical-interface timing estimates, excluding qualified Tesseract encoding and arbitrary-angle synthesis. No fault-tolerant speedup or industrial quantum advantage is established."
+  },
+  "cases": [
+    {
+      "slug": "energy_qaoa",
+      "key": "energy_QAOA_16_generators_4_periods_8_layers",
+      "label": "Energy: unit-commitment QAOA",
+      "evidence": "energy_qaoa/evidence.json",
+      "evidence_sha256": "bfcf11dbf48bae58c90362a7a70a780f8d67c66a2c2fe7afe58aa863a9b4a3c2",
+      "programs": "energy_qaoa/program.jsonl.gz",
+      "programs_sha256": "f84a5045e9cb47f5eea8cc82a6bc6901c7872df6d72af0674037e6d42b570296",
+      "quantum_execution_time_saving": {
+        "ratio_of_means": 0.46236650994485606,
+        "paired_jackknife_MC_standard_error": 0.005701155218383532,
+        "approximate_MC95_interval": [
+          0.4511922457168243,
+          0.4735407741728878
+        ]
+      }
+    },
+    {
+      "slug": "routing_qaoa",
+      "key": "logistics_QAOA_9_cities_8_layers",
+      "label": "Logistics: route-planning QAOA",
+      "evidence": "routing_qaoa/evidence.json",
+      "evidence_sha256": "56621b206907c9b080a841f5e3181ffc1b84ce6201109f561de2e2f8d6f9d7d5",
+      "programs": "routing_qaoa/program.jsonl.gz",
+      "programs_sha256": "c1be7f47e68800bc8be54b773aec5213f4ddab06a1caacf0df576cc4a06ad464",
+      "quantum_execution_time_saving": {
+        "ratio_of_means": 0.4203885267084637,
+        "paired_jackknife_MC_standard_error": 0.0037603072764176406,
+        "approximate_MC95_interval": [
+          0.4130183244466851,
+          0.4277587289702423
+        ]
+      }
+    },
+    {
+      "slug": "chemistry_qpe",
+      "key": "chemistry_qpe",
+      "label": "Chemistry: molecular-energy phase estimation",
+      "evidence": "chemistry_qpe/evidence.json",
+      "evidence_sha256": "bc6d8adfbc4d59ed34860eafaab9d334fa1070d911c2da5b66659042cdf30292",
+      "programs": "chemistry_qpe/program.jsonl.gz",
+      "programs_sha256": "f5aee06bd0b3b29d90f602ebf16a9e85f005df66956c4b8a3dd3c0eed7461ecf",
+      "quantum_execution_time_saving": {
+        "ratio_of_means": 0.3447875232329424,
+        "paired_jackknife_MC_standard_error": 0.000540570333087672,
+        "approximate_MC95_interval": [
+          0.3437280053800905,
+          0.3458470410857942
+        ]
+      }
+    },
+    {
+      "slug": "adapt_vqe",
+      "key": "chemistry_adapt",
+      "label": "Chemistry: ADAPT-VQE",
+      "evidence": "adapt_vqe/evidence.json",
+      "evidence_sha256": "231094a60ae78245b04eecc6fdb245e072f319f7d1a91f6ee1384dac1c4fcc5a",
+      "programs": "adapt_vqe/program.jsonl.gz",
+      "programs_sha256": "65bc38c47f3151bca9e9b310763c3ddec0dc69ca2abfbe468370d73e0f2960bd",
+      "quantum_execution_time_saving": {
+        "ratio_of_means": 0.28726321116842346,
+        "paired_jackknife_MC_standard_error": 0.0014334140677530294,
+        "approximate_MC95_interval": [
+          0.28445371959562754,
+          0.2900727027412194
+        ]
+      }
+    },
+    {
+      "slug": "materials_qpe",
+      "key": "materials_hubbard_qpe",
+      "label": "Materials: Hubbard phase estimation",
+      "evidence": "materials_qpe/evidence.json",
+      "evidence_sha256": "b0d29d125a0bfdc74b81f688c1f22e5e9092c0f6a222cc006821b4a9fbf0e3db",
+      "programs": "materials_qpe/program.jsonl.gz",
+      "programs_sha256": "8d89bbc10423ad4070792608fa8f4822def80540fbd8815be79a4480ec2784eb",
+      "quantum_execution_time_saving": {
+        "ratio_of_means": 0.2515789194613782,
+        "paired_jackknife_MC_standard_error": 0.0023491474346066556,
+        "approximate_MC95_interval": [
+          0.24697459048954917,
+          0.2561832484332073
+        ]
+      }
+    }
+  ],
+  "replay_checks": [
+    {
+      "workload": "energy_qaoa",
+      "seed": 20261115,
+      "exact_timing_work_layout_replay": true
+    },
+    {
+      "workload": "routing_qaoa",
+      "seed": 20261115,
+      "exact_timing_work_layout_replay": true
+    },
+    {
+      "workload": "chemistry_qpe",
+      "seed": 20261115,
+      "exact_timing_work_layout_replay": true
+    },
+    {
+      "workload": "adapt_vqe",
+      "seed": 20261115,
+      "exact_timing_work_layout_replay": true
+    },
+    {
+      "workload": "materials_qpe",
+      "seed": 20261115,
+      "exact_timing_work_layout_replay": true
+    }
+  ],
+  "environment": {
+    "python": "3.12.5",
+    "numpy": "2.5.4",
+    "pytest": "9.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1"
+  },
+  "sha256": {
+    "README.md": "7ac0b0cdecd4348a31abd5d187ef3620b3ae3e032f3583b6973f76ab55cdf356",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "adapt_vqe/README.md": "8e2837b2f117fcbb329217cce9cd44955b5dcc072ceaf6aa0758ca7aaadac41c",
+    "adapt_vqe/evidence.json": "231094a60ae78245b04eecc6fdb245e072f319f7d1a91f6ee1384dac1c4fcc5a",
+    "adapt_vqe/program.jsonl.gz": "65bc38c47f3151bca9e9b310763c3ddec0dc69ca2abfbe468370d73e0f2960bd",
+    "chemistry_qpe/README.md": "9545b23ac9f158a690a4815cc575de51e4344e9399510fe83c83ef02daa6656b",
+    "chemistry_qpe/evidence.json": "bc6d8adfbc4d59ed34860eafaab9d334fa1070d911c2da5b66659042cdf30292",
+    "chemistry_qpe/future-demo-results/accuracy.json": "edef923123e614f0479157b97c0f9f1149e072da7003d0c1e7f331ffa3ba5752",
+    "chemistry_qpe/future-demo-results/controlled-U.json": "40edd18aaae148202a97f07aadc29e1c7b81eea01b4bb2dc147e8c992ba34f09",
+    "chemistry_qpe/future-demo-results/manifest.json": "6ef456f2145c0f38f43fae4d6645f8b1bb333da211521fd04d780decf8e6dbc4",
+    "chemistry_qpe/future-demo-results/overview.png": "32b533db3f29c17c4791496448c10ba64bfb0e86fba15bfd34833b009c34e236",
+    "chemistry_qpe/future-demo-results/overview.svg": "0e124d3526a902716242835f03e3887b30e607dda50f13a515ed4a3bfc75d491",
+    "chemistry_qpe/future-demo-results/schedule.json": "b875565f561c3c79008e1dc5bbf172464f19b28b987225e6e1f027a7f00f5bf3",
+    "chemistry_qpe/future-demo-results/summary.csv": "3df8ddb905e48e385d2479d4d3ca9c4532e3695e470f44c4d2ce8ca32d1cfd71",
+    "chemistry_qpe/future-demo.md": "bb4e89245cb11e9d91bb26f6b0269263efcc62fb5c0a5ddc26a81605e8af48b0",
+    "chemistry_qpe/future_accuracy.py": "fdd06fab4280d2b8bb32337c845785d21bad0310401f6304cc261ade1903d2cd",
+    "chemistry_qpe/future_demo.py": "02c780e2e05665d7d6b19beb40032d413c3f83f1b35e765bda63fd836e9dc1c3",
+    "chemistry_qpe/future_plot.py": "3e1d90fe2803e260d31ab3c236cbae78bbdf7e641149fc95d9a9f37ac64c3aee",
+    "chemistry_qpe/program.jsonl.gz": "f5aee06bd0b3b29d90f602ebf16a9e85f005df66956c4b8a3dd3c0eed7461ecf",
+    "common/__init__.py": "f1bf2e1be65efc5a4b76274c5c55bad8aefc05b6bb0fc8b00e92281b2c60979b",
+    "common/backend.py": "5ea8ae340195c102019fcec1fe1b083d6e04cc68c4f125bff346e2e0483af734",
+    "common/circuit.py": "fcb40efb166bfe96718e1336f9960724c07ab5dcd12d0ba20f333b22ccea9e7b",
+    "common/data/hubbard-4x4-doped-program-v2.json": "9dcc4d385b46811df27b725d63eaabe5229a052395b1e69a3487c83e8c4c211e",
+    "common/data/hubbard-4x4-hamiltonian-v1.json": "4e71567d976034f58de6e552219bd2787cb612757dbb9586b56f67f714c7fda4",
+    "common/data/hubbard-8x8-doped-program-v2.json": "06ae63c2849ab3bafd88c0eca5be004458f92458214d4e29902a051f30c69cff",
+    "common/data/lih-adapt-trace-v1.json": "5198ce9033aa4f9c1a806d02f0883f447691f941288cda06acb11a1315fb4801",
+    "common/data/lih-hamiltonian.npz": "b23c4c5b95f8195172d31e2591abc6a3fa06f7480c48eedae31d63d69c260815",
+    "common/data/lih-measurement-plan-v1.json": "bb497c5cd9d98ec735e374c3371dbe2ea0919757c83d789242c4184107ee94c9",
+    "common/data/lih-pauli-hamiltonian.json": "9b908cb2b6a6c038d7d95023663cda2353d348428cf4e23e5ec33aa593db0183",
+    "common/data/lih-qpe-program-v1.json": "d9225cf0db05632ac287e772c88332dc5aaadae71aaca4bb919332bd87f2ce11",
+    "common/data/lih-screening-observables-v1.json.gz": "6e23ceb2a2c18ef2e0ff585dab79495011388915d5ed5c0b20becb42106893a0",
+    "common/formal/.gitignore": "84129ddc2ef7700e5c74989a2c3daa17914023cf010d31829fa30686056c9da5",
+    "common/formal/AlgorithmAudit.lean": "fe13b22b46bee2baa5e03247491931c240651bdc11c49a1c6cd86a02cf3cfa7b",
+    "common/formal/AlgorithmComposition.lean": "465f81b83df7ea684592003e5e2ad38c87c378a65a0927aaa6f03b69d568cf72",
+    "common/formal/FactoryProof.lean": "8540aaed322d858212a3727c40642cda304504952622e3bf1d1874cf32e979e2",
+    "common/formal/FactorySpecification.lean": "147c118afbf91ac021a24fba1cb255999ef901a8949e61ed8e0b015a7a51402d",
+    "common/formal/NewHamiltonianSpec.lean": "94569d43380f20d799d6e19185ab1b079638345c8c062e310f4e8399bf5e209f",
+    "common/formal/PauliRotationAudit.lean": "e885bab500e58b1059b86785fcf4c1e6fda7a01864e7137f19bcbaf784cf3afe",
+    "common/formal/PauliRotationProof.lean": "e0694cb75be83d8d50c6803cdad93b318feaebacce95ab86d0f33158084b096a",
+    "common/formal/PauliRotationSpecification.lean": "668faf5627670fef311a33a7d79c283b6c6f83d4fe479d0edc986d957670dc49",
+    "common/formal/QPESpecification.lean": "cb5af2cc594993a4880bee1013b62267c579b9001c060f1a13222a0cbf0c279c",
+    "common/formal/README.md": "6c37ab2fe93ec331295878495122734eecd477edd216665cc39cc12f12ee36ad",
+    "common/formal/check.ps1": "4ba7e4e4fc2eba94609f47906fb5668a1853f3eba94efae27d26aeeed2d7b3c1",
+    "common/formal/lakefile.lean": "f9bb343af59710e958a243adb5ba8b86ea7a103a7690807e7636837ab43cc507",
+    "common/formal/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
+    "common/formal/verification-v1.json": "4be31765e0526b952777a3d702703b18f502f102dd1ec2f65ac730a7912e3eeb",
+    "common/model.py": "71a016535f0248d44c1589480d6f3c759792659fdace44d9e4c63a229c21ed39",
+    "common/selected.py": "ad4cd9b2b085958d52ce245c4767a255a845853a6f4121e669b0199875149323",
+    "common/test_backend.py": "e6055e2d77d1e7498a180e4eab4eaa078b8222861a9f90e637ce69c22d77f36f",
+    "common/test_circuit.py": "52d50d440e819fa17c9a1046074763e1def0bef380dd93daf291213ca05afa96",
+    "common/test_evidence.py": "bc0d50bb08e59ebf6da80138eb1d705f46188b19f4071da3537674bfc41db12d",
+    "common/test_future_qpe_accuracy.py": "36f02dc94e89def580148febaa1db57f6c8cd254d4d4b02d1e180415921cb77d",
+    "common/test_future_qpe_compilation.py": "438055391c91e90fcfb25f678f59152d071ac1e7c358fec0c3a8580d48d65110",
+    "common/test_future_qpe_evidence.py": "f6b8b998e5f245fa682803dcc016ec35b4b081eb17cfb6f2bdd28677ad99b4ae",
+    "common/test_future_qpe_schedule.py": "38a5b4af3bf0ca8b09cd9e0a6caad02111393f555bcd1ccdfdeffdfdb6f6bc3b",
+    "common/test_model.py": "9b8b5ed9caf3abd64ea844bb096209cc078d217c584cdfea195163d4a6eb5f84",
+    "common/test_run.py": "60e1e88d11e8f7f2303384c2d93e82b97be95df5407da055341ad7b312b46136",
+    "common/test_selected.py": "1c0b40e09c0f3618f9ebe33fe805320210afd12a98f2488afbe4105a3039225f",
+    "energy_qaoa/README.md": "3810b134a9c2caccabed555a6c125e443aefc5314ccd49cef9971293e082bf8e",
+    "energy_qaoa/evidence.json": "bfcf11dbf48bae58c90362a7a70a780f8d67c66a2c2fe7afe58aa863a9b4a3c2",
+    "energy_qaoa/program.jsonl.gz": "f84a5045e9cb47f5eea8cc82a6bc6901c7872df6d72af0674037e6d42b570296",
+    "figures/overview.png": "e5d815cb5dfb1b5056a23266c6d38da84acf21cbbbd7e29cc0bb7692bd6447ee",
+    "figures/overview.svg": "df38fb8be4d423fafb801943e7a9f6a3c6591564445de67f57896a47c8441b2e",
+    "figures/summary.csv": "a8f3781dd74029995a61e149793b47941af3c31af5863ad072560efc0f37d72d",
+    "materials_qpe/README.md": "3232167074fb0beebc20cb1f740771d91a09b7a627bc7954221e6cc19ea3fc9b",
+    "materials_qpe/evidence.json": "b0d29d125a0bfdc74b81f688c1f22e5e9092c0f6a222cc006821b4a9fbf0e3db",
+    "materials_qpe/program.jsonl.gz": "8d89bbc10423ad4070792608fa8f4822def80540fbd8815be79a4480ec2784eb",
+    "render.py": "f5a6af834bcd6d311602aa4c5459ff90656fdb6a31fd22dbe38d835c6863cd19",
+    "requirements.txt": "3f90a7e5111191a5c58b5a8a89ed3f9ea6dc52dcb4bf9cd1fee9a43cee9d68c4",
+    "routing_qaoa/README.md": "57cee225405ad045d648788a12fddd8f36210494df74fc7b071ac6b66aff3109",
+    "routing_qaoa/evidence.json": "56621b206907c9b080a841f5e3181ffc1b84ce6201109f561de2e2f8d6f9d7d5",
+    "routing_qaoa/program.jsonl.gz": "c1be7f47e68800bc8be54b773aec5213f4ddab06a1caacf0df576cc4a06ad464",
+    "run.py": "a07ee1740a3afca034f5b8b06b8983e175653200a5adb936492ecefc68c63491"
+  }
+}

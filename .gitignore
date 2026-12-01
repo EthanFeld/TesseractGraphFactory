@@ -1,0 +1,24 @@
+# Local environments, credentials and build products
+.venv/
+**/.venv/
+.*-venv/
+.env
+.env.*
+*.pem
+*.key
+.h2-monitor-private/
+.cache*/
+__pycache__/
+*.py[cod]
+**/*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+**/build/
+tmp/
+
+# Newly generated local runs
+demo-output*/
+guppy-qualification*/
+resource_estimates/replication*/

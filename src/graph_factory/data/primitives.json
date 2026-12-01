@@ -1,0 +1,55 @@
+{
+  "plus_generators": [
+    "+ZZZZ____________",
+    "+____ZZZZ________",
+    "+________ZZZZ____",
+    "+Z___Z___Z___Z___",
+    "+_Z___Z___Z___Z__",
+    "+__Z___Z___Z___Z_",
+    "+ZZZ_ZZZ_ZZZ____Z",
+    "+XXXXXXXX________",
+    "+XXXX____XXXX____",
+    "+XX__XX__XX__XX__",
+    "+X_X_X_X_X_X_X_X_",
+    "+X__X_XX__XX_X__X",
+    "+__________XX__XX",
+    "+_____XX__XX_____",
+    "+______XX__XX____",
+    "+_________XX__XX_"
+  ],
+  "center": [
+    "+XXXX________XXXX",
+    "+____XXXX____XXXX",
+    "+________XXXXXXXX",
+    "+ZZZZ________ZZZZ",
+    "+____ZZZZ____ZZZZ",
+    "+________ZZZZZZZZ",
+    "+X__XX__XX__XX__X",
+    "+_X_X_X_X_X_X_X_X",
+    "+Z__ZZ__ZZ__ZZ__Z",
+    "+_Z_Z_Z_Z_Z_Z_Z_Z"
+  ],
+  "logical_x": [
+    "+_____XX__XX_____",
+    "+XX__XX__________",
+    "+_XX__XX_________",
+    "+____XX__XX______"
+  ],
+  "logical_z": [
+    "+__________ZZ__ZZ",
+    "+_____ZZ__ZZ_____",
+    "+______ZZ__ZZ____",
+    "+_________ZZ__ZZ_"
+  ],
+  "graph": [
+    "+_____YY__YY_____",
+    "+XX__XX____ZZ__ZZ",
+    "+_XX__XX__ZZ__ZZ_",
+    "+____XXZZXXZZ____"
+  ],
+  "provenance": {
+    "specification": "Explicit native operations and decoder tables. Signed target and operator identities verified by tests/graph_factory/test_physics.py.",
+    "prior_art": "Reichardt et al., arXiv:2409.04628v2, Fig. 9a; see docs/sources.md.",
+    "frozen_operation_origin_sha256": "b7cb0515b9def197b7688deec2329fd999fe6a46eb4701b189f06d0ef19fed34"
+  }
+}
